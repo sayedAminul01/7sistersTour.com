@@ -212,11 +212,11 @@ input, select, textarea { font-family: inherit; }
 .btn-primary:hover { background: var(--primary-hover); transform: translateY(-1px); }
 
 .btn-amber {
-  background: var(--accent);
+  background: var(--accent-hover);
   color: #FFFFFF;
   box-shadow: 0 2px 8px rgba(217, 119, 6, 0.25);
 }
-.btn-amber:hover { background: var(--accent-hover); transform: translateY(-1px); }
+.btn-amber:hover { background: #92400E; transform: translateY(-1px); }
 
 .btn-wa {
   background: linear-gradient(135deg, #22C55E, #128C7E);
@@ -2204,3 +2204,5 @@ footer {
   .lightbox-prev { left: 8px; }
   .lightbox-next { right: 8px; }
 }
+
+.footer-bottom a { text-decoration: underline; }

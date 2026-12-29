@@ -79,8 +79,17 @@ document.addEventListener('DOMContentLoaded', () => {
   const slideDots = document.querySelectorAll('.slide-dot');
   let currentSlide = 0;
 
+  const loadSlide = (s) => {
+    if (s?.dataset.bg) {
+      s.style.backgroundImage = `url('${s.dataset.bg}')`;
+      delete s.dataset.bg;
+    }
+  };
+  window.addEventListener('load', () => setTimeout(() => loadSlide(slides[1]), 3000));
+
   if (slides.length > 1) {
     function showSlide(n) {
+      loadSlide(slides[(n + slides.length) % slides.length]);
       slides[currentSlide]?.classList.remove('active');
       slideDots[currentSlide]?.classList.remove('active');
       currentSlide = (n + slides.length) % slides.length;

@@ -33,9 +33,9 @@
   <!-- Performance Preconnects & Preload LCP Hero -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="image" href="./images/h1.png">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="preload" as="image" href="./images/h1.webp" fetchpriority="high">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" media="print" onload="this.media='all'">
   <link rel="stylesheet" href="style.css">
 
   <!-- Rich Structured Data (TravelAgency, Packages, Reviews & FAQ for Organic Traffic) -->
@@ -204,8 +204,8 @@
   <!-- ===== HEADER / NAVBAR ===== -->
   <header id="navbar">
     <div class="container nav-inner">
-      <a href="/" class="nav-logo" aria-label="7 Sisters Tour Home">
-        <img src="./7sisterstour%20com.png" alt="7SistersTour.com Logo" width="54" height="36">
+      <a href="/" class="nav-logo">
+        <img src="./images/logo-small.webp" alt="7SistersTour.com Logo" width="54" height="36">
         <div class="logo-wordmark">
           <span class="logo-title">7Sisters<span>Tour.com</span></span>
           <span class="logo-tagline">Northeast India Experts</span>
@@ -306,10 +306,10 @@
     <!-- ===== COMPACT HERO SECTION ===== -->
     <section id="hero">
       <div class="hero-slides" aria-hidden="true">
-        <div class="hero-slide active" style="background-image: url('./images/h1.png')"></div>
-        <div class="hero-slide" style="background-image: url('./images/h2.png')"></div>
-        <div class="hero-slide" style="background-image: url('./images/dawki.png')"></div>
-        <div class="hero-slide" style="background-image: url('./images/jangWater.png')"></div>
+        <div class="hero-slide active" style="background-image: url('./images/h1.webp')"></div>
+        <div class="hero-slide" data-bg="./images/h2.webp"></div>
+        <div class="hero-slide" data-bg="./images/dawki.webp"></div>
+        <div class="hero-slide" data-bg="./images/jangWater.webp"></div>
       </div>
       <div class="hero-overlay"></div>
 
@@ -352,7 +352,7 @@
         </div>
       </div>
 
-      <div class="slide-dots" aria-label="Hero slide indicators">
+      <div class="slide-dots" role="group" aria-label="Hero slide indicators">
         <span class="slide-dot active" data-slide="0"></span>
         <span class="slide-dot" data-slide="1"></span>
         <span class="slide-dot" data-slide="2"></span>
@@ -427,7 +427,7 @@
           <!-- Meghalaya -->
           <article class="package-card reveal">
             <div class="package-img">
-              <img src="./images/dawki.png" alt="Crystal clear Umngot River boating in Dawki Meghalaya tour package" loading="lazy" decoding="async">
+              <img src="./images/dawki.webp" alt="Crystal clear Umngot River boating in Dawki Meghalaya tour package" loading="lazy" decoding="async">
               <span class="pkg-tag hot">Most Popular</span>
               <span class="pkg-duration"><i class="far fa-clock"></i> 4N / 5D</span>
             </div>
@@ -458,7 +458,7 @@
           <!-- Tawang -->
           <article class="package-card reveal">
             <div class="package-img">
-              <img src="./images/jangWater.png" alt="Nuranang Jang Waterfall in Tawang Arunachal Pradesh tour package" loading="lazy" decoding="async">
+              <img src="./images/jangWater.webp" alt="Nuranang Jang Waterfall in Tawang Arunachal Pradesh tour package" loading="lazy" decoding="async">
               <span class="pkg-tag">Himalayan Gem</span>
               <span class="pkg-duration"><i class="far fa-clock"></i> 6N / 7D</span>
             </div>
@@ -489,7 +489,7 @@
           <!-- Kamakhya & Kaziranga -->
           <article class="package-card reveal">
             <div class="package-img">
-              <img src="./images/kamakazi.png" alt="Maa Kamakhya Temple Guwahati and Kaziranga National Park one-horned rhino safari" loading="lazy" decoding="async">
+              <img src="./images/kamakazi.webp" alt="Maa Kamakhya Temple Guwahati and Kaziranga National Park one-horned rhino safari" loading="lazy" decoding="async">
               <span class="pkg-tag">Quick Getaway</span>
               <span class="pkg-duration"><i class="far fa-clock"></i> 2N / 3D</span>
             </div>
@@ -520,7 +520,7 @@
           <!-- Mizoram -->
           <article class="package-card reveal">
             <div class="package-img">
-              <img src="./images/mizoram.jpg" alt="Aizawl hillside town and Reiek lush green mountains in Mizoram tour package" loading="lazy" decoding="async">
+              <img src="./images/mizoram.webp" alt="Aizawl hillside town and Reiek lush green mountains in Mizoram tour package" loading="lazy" decoding="async">
               <span class="pkg-tag hot">New Route</span>
               <span class="pkg-duration"><i class="far fa-clock"></i> 4N / 5D</span>
             </div>
@@ -560,7 +560,7 @@
             <h2 class="section-title">All <span>Travel Services</span> Under One Roof</h2>
             <p class="section-sub">Filter and pick exactly what you need — from stays and airport cabs to Couple, Group, Solo &amp; Mizoram trips.</p>
           </div>
-          <div class="filter-pills" role="tablist" aria-label="Filter travel services">
+          <div class="filter-pills" role="group" aria-label="Filter travel services">
             <button class="filter-pill svc-filter-btn active" data-filter="all">All Services (8)</button>
             <button class="filter-pill svc-filter-btn" data-filter="stays">Stays &amp; Cars</button>
             <button class="filter-pill svc-filter-btn" data-filter="styles">Couple / Group / Solo</button>
@@ -572,7 +572,7 @@
           <!-- 1. Room Booking -->
           <article class="service-card reveal" id="svc-room" data-category="stays">
             <div class="svc-img-wrap">
-              <img src="./images/homestay.jpg" alt="Boutique hillside hotel and eco homestay room booking in Northeast India" loading="lazy" decoding="async">
+              <img src="./images/homestay.webp" alt="Boutique hillside hotel and eco homestay room booking in Northeast India" loading="lazy" decoding="async">
               <span class="svc-badge popular">Popular</span>
             </div>
             <div class="svc-body">
@@ -595,7 +595,7 @@
           <!-- 2. Car Booking -->
           <article class="service-card reveal" id="svc-car" data-category="stays">
             <div class="svc-img-wrap">
-              <img src="./images/25.jpeg" alt="7 Sisters Tour white Ertiga rental car on snowy Sela Pass road to Tawang" loading="lazy" decoding="async">
+              <img src="./images/25.webp" alt="7 Sisters Tour white Ertiga rental car on snowy Sela Pass road to Tawang" loading="lazy" decoding="async">
               <span class="svc-badge">Airport Pickup</span>
             </div>
             <div class="svc-body">
@@ -618,7 +618,7 @@
           <!-- 3. Tour Packages -->
           <article class="service-card reveal" id="svc-tour" data-category="tours">
             <div class="svc-img-wrap">
-              <img src="./images/dawki.png" alt="All-inclusive Northeast India tour packages across 7 Sisters states" loading="lazy" decoding="async">
+              <img src="./images/dawki.webp" alt="All-inclusive Northeast India tour packages across 7 Sisters states" loading="lazy" decoding="async">
               <span class="svc-badge popular">Trending</span>
             </div>
             <div class="svc-body">
@@ -641,7 +641,7 @@
           <!-- 4. Corporate Car Rental -->
           <article class="service-card reveal" id="svc-corporate" data-category="stays">
             <div class="svc-img-wrap">
-              <img src="./images/h2.png" alt="Executive SUV corporate car rental driving through Northeast mountain highway" loading="lazy" decoding="async">
+              <img src="./images/h2.webp" alt="Executive SUV corporate car rental driving through Northeast mountain highway" loading="lazy" decoding="async">
               <span class="svc-badge">Business Fleet</span>
             </div>
             <div class="svc-body">
@@ -664,7 +664,7 @@
           <!-- 5. Couple Trip (NEW) -->
           <article class="service-card reveal" id="svc-couple" data-category="styles">
             <div class="svc-img-wrap">
-              <img src="./images/15.jpeg" class="img-top" alt="Happy couple dressed in traditional Khasi attire during Meghalaya Couple Trip" loading="lazy" decoding="async">
+              <img src="./images/15.webp" class="img-top" alt="Happy couple dressed in traditional Khasi attire during Meghalaya Couple Trip" loading="lazy" decoding="async">
               <span class="svc-badge new">Honeymoon Pick</span>
             </div>
             <div class="svc-body">
@@ -687,7 +687,7 @@
           <!-- 6. Group Trip (NEW) -->
           <article class="service-card reveal" id="svc-group" data-category="styles">
             <div class="svc-img-wrap">
-              <img src="./images/9.jpeg" class="img-group" alt="Friends smiling together in Meghalaya hills on a Group Trip with 7 Sisters Tour" loading="lazy" decoding="async">
+              <img src="./images/9.webp" class="img-group" alt="Friends smiling together in Meghalaya hills on a Group Trip with 7 Sisters Tour" loading="lazy" decoding="async">
               <span class="svc-badge new">Best Value</span>
             </div>
             <div class="svc-body">
@@ -710,7 +710,7 @@
           <!-- 7. Solo Trip (NEW) -->
           <article class="service-card reveal" id="svc-solo" data-category="styles">
             <div class="svc-img-wrap">
-              <img src="./images/7.jpeg" class="img-top" alt="Solo traveler enjoying turquoise river and red arch bridge on a Northeast India Solo Trip" loading="lazy" decoding="async">
+              <img src="./images/7.webp" class="img-top" alt="Solo traveler enjoying turquoise river and red arch bridge on a Northeast India Solo Trip" loading="lazy" decoding="async">
               <span class="svc-badge new">Safe &amp; Guided</span>
             </div>
             <div class="svc-body">
@@ -733,7 +733,7 @@
           <!-- 8. Mizoram Trip (NEW) -->
           <article class="service-card reveal" id="svc-mizoram" data-category="tours">
             <div class="svc-img-wrap">
-              <img src="./images/mizoram.jpg" alt="Mizoram Trip panoramic hills of Aizawl and Reiek Tlang Northeast India" loading="lazy" decoding="async">
+              <img src="./images/mizoram.webp" alt="Mizoram Trip panoramic hills of Aizawl and Reiek Tlang Northeast India" loading="lazy" decoding="async">
               <span class="svc-badge new">New Service</span>
             </div>
             <div class="svc-body">
@@ -765,7 +765,7 @@
             <h2 class="section-title">Traveler <span>Photo Gallery</span></h2>
             <p class="section-sub">Authentic snapshots from our recent Meghalaya, Tawang, Kaziranga &amp; Guwahati Airport tours — tap any photo to enlarge.</p>
           </div>
-          <div class="filter-pills" role="tablist" aria-label="Filter gallery photos">
+          <div class="filter-pills" role="group" aria-label="Filter gallery photos">
             <button class="filter-pill gal-filter-btn active" data-filter="all">All Highlights</button>
             <button class="filter-pill gal-filter-btn" data-filter="meghalaya">Meghalaya</button>
             <button class="filter-pill gal-filter-btn" data-filter="tawang">Tawang</button>
@@ -776,7 +776,7 @@
 
         <div class="gallery-grid reveal">
           <figure class="gallery-item" data-category="meghalaya" data-caption="Living Root Bridge — Mawlynnong, Meghalaya">
-            <img src="./images/18.jpeg" alt="Ancient Living Root Bridge over emerald river stream in Mawlynnong Meghalaya" loading="lazy" decoding="async">
+            <img src="./images/18.webp" alt="Ancient Living Root Bridge over emerald river stream in Mawlynnong Meghalaya" loading="lazy" decoding="async">
             <figcaption class="gallery-overlay">
               <div class="gallery-caption">Living Root Bridge<small>Mawlynnong, Meghalaya</small></div>
               <span class="gallery-zoom"><i class="fas fa-expand"></i></span>
@@ -784,7 +784,7 @@
           </figure>
 
           <figure class="gallery-item" data-category="meghalaya" data-caption="Natural Limestone Cave Skylight — Cherrapunji">
-            <img src="./images/1.jpeg" alt="Sunbeams entering natural limestone cave in Cherrapunji Meghalaya" loading="lazy" decoding="async">
+            <img src="./images/1.webp" alt="Sunbeams entering natural limestone cave in Cherrapunji Meghalaya" loading="lazy" decoding="async">
             <figcaption class="gallery-overlay">
               <div class="gallery-caption">Cherrapunji Caves<small>Sohra, Meghalaya</small></div>
               <span class="gallery-zoom"><i class="fas fa-expand"></i></span>
@@ -792,7 +792,7 @@
           </figure>
 
           <figure class="gallery-item" data-category="assam travelers" data-caption="Wildlife Jeep Safari — Assam Sanctuary">
-            <img src="./images/11.jpeg" class="img-top" alt="Family enjoying open Gypsy wildlife jeep safari in Assam" loading="lazy" decoding="async">
+            <img src="./images/11.webp" class="img-top" alt="Family enjoying open Gypsy wildlife jeep safari in Assam" loading="lazy" decoding="async">
             <figcaption class="gallery-overlay">
               <div class="gallery-caption">Wildlife Jeep Safari<small>Assam Safari Tour</small></div>
               <span class="gallery-zoom"><i class="fas fa-expand"></i></span>
@@ -800,7 +800,7 @@
           </figure>
 
           <figure class="gallery-item" data-category="tawang travelers" data-caption="Sela Pass (13,700 ft) — Tawang Road Trip">
-            <img src="./images/26.jpeg" class="img-top" alt="Traveler at I Love Sela Pass snow viewpoint en route to Tawang Arunachal Pradesh" loading="lazy" decoding="async">
+            <img src="./images/26.webp" class="img-top" alt="Traveler at I Love Sela Pass snow viewpoint en route to Tawang Arunachal Pradesh" loading="lazy" decoding="async">
             <figcaption class="gallery-overlay">
               <div class="gallery-caption">Sela Pass Snow<small>Tawang, Arunachal</small></div>
               <span class="gallery-zoom"><i class="fas fa-expand"></i></span>
@@ -808,7 +808,7 @@
           </figure>
 
           <figure class="gallery-item" data-category="tawang" data-caption="Giant Buddha Statue — Tawang Monastery Circuit">
-            <img src="./images/21.jpeg" class="img-top" alt="Giant golden Buddha statue overlooking misty Tawang valley Arunachal Pradesh" loading="lazy" decoding="async">
+            <img src="./images/21.webp" class="img-top" alt="Giant golden Buddha statue overlooking misty Tawang valley Arunachal Pradesh" loading="lazy" decoding="async">
             <figcaption class="gallery-overlay">
               <div class="gallery-caption">Tawang Buddha Park<small>Arunachal Pradesh</small></div>
               <span class="gallery-zoom"><i class="fas fa-expand"></i></span>
@@ -816,7 +816,7 @@
           </figure>
 
           <figure class="gallery-item" data-category="tawang travelers" data-caption="Bum La Pass (15,200 ft) — Indo-China Border">
-            <img src="./images/23.jpeg" class="img-top" alt="Snowy Bum La Pass at 15200 feet near Tawang Arunachal Pradesh" loading="lazy" decoding="async">
+            <img src="./images/23.webp" class="img-top" alt="Snowy Bum La Pass at 15200 feet near Tawang Arunachal Pradesh" loading="lazy" decoding="async">
             <figcaption class="gallery-overlay">
               <div class="gallery-caption">Bum La Pass 15,200 ft<small>Tawang Border Tour</small></div>
               <span class="gallery-zoom"><i class="fas fa-expand"></i></span>
@@ -824,7 +824,7 @@
           </figure>
 
           <figure class="gallery-item" data-category="meghalaya travelers" data-caption="Nohkalikai Falls Viewpoint — Cherrapunji">
-            <img src="./images/14.jpeg" class="img-top" alt="Travelers admiring Nohkalikai Waterfall plunging into lush green canyon in Cherrapunji" loading="lazy" decoding="async">
+            <img src="./images/14.webp" class="img-top" alt="Travelers admiring Nohkalikai Waterfall plunging into lush green canyon in Cherrapunji" loading="lazy" decoding="async">
             <figcaption class="gallery-overlay">
               <div class="gallery-caption">Nohkalikai Falls<small>Cherrapunji, Meghalaya</small></div>
               <span class="gallery-zoom"><i class="fas fa-expand"></i></span>
@@ -832,7 +832,7 @@
           </figure>
 
           <figure class="gallery-item" data-category="assam travelers" data-caption="Traditional Assamese Gamosa Welcome — Guwahati Airport">
-            <img src="./images/2.jpeg" class="img-top" alt="Group of travelers welcomed with traditional Assamese Gamosa at Guwahati Airport" loading="lazy" decoding="async">
+            <img src="./images/2.webp" class="img-top" alt="Group of travelers welcomed with traditional Assamese Gamosa at Guwahati Airport" loading="lazy" decoding="async">
             <figcaption class="gallery-overlay">
               <div class="gallery-caption">Airport Gamosa Welcome<small>Guwahati, Assam</small></div>
               <span class="gallery-zoom"><i class="fas fa-expand"></i></span>
@@ -840,7 +840,7 @@
           </figure>
 
           <figure class="gallery-item" data-category="meghalaya travelers" data-caption="Turquoise Waterfall Dip — Krang Suri / Phe Phe Falls">
-            <img src="./images/sahil.jpeg" class="img-top" alt="Happy traveler swimming in crystal turquoise waterfall pool in Meghalaya" loading="lazy" decoding="async">
+            <img src="./images/sahil.webp" class="img-top" alt="Happy traveler swimming in crystal turquoise waterfall pool in Meghalaya" loading="lazy" decoding="async">
             <figcaption class="gallery-overlay">
               <div class="gallery-caption">Turquoise Waterfall<small>Jaintia Hills, Meghalaya</small></div>
               <span class="gallery-zoom"><i class="fas fa-expand"></i></span>
@@ -848,7 +848,7 @@
           </figure>
 
           <figure class="gallery-item" data-category="tawang travelers" data-caption="Couple at Nuranang Waterfall — Tawang">
-            <img src="./images/20.jpeg" class="img-top" alt="Couple posing in front of majestic Jang Nuranang Waterfall in Tawang" loading="lazy" decoding="async">
+            <img src="./images/20.webp" class="img-top" alt="Couple posing in front of majestic Jang Nuranang Waterfall in Tawang" loading="lazy" decoding="async">
             <figcaption class="gallery-overlay">
               <div class="gallery-caption">Jang Waterfall Couple<small>Tawang, Arunachal</small></div>
               <span class="gallery-zoom"><i class="fas fa-expand"></i></span>
@@ -856,7 +856,7 @@
           </figure>
 
           <figure class="gallery-item" data-category="meghalaya travelers" data-caption="Friends Group Trip — Misty Shillong Hills">
-            <img src="./images/9.jpeg" class="img-top" alt="Friends group enjoying green rolling hills during Meghalaya Group Trip" loading="lazy" decoding="async">
+            <img src="./images/9.webp" class="img-top" alt="Friends group enjoying green rolling hills during Meghalaya Group Trip" loading="lazy" decoding="async">
             <figcaption class="gallery-overlay">
               <div class="gallery-caption">Friends Group Tour<small>Shillong Hills</small></div>
               <span class="gallery-zoom"><i class="fas fa-expand"></i></span>
@@ -864,7 +864,7 @@
           </figure>
 
           <figure class="gallery-item" data-category="tawang travelers" data-caption="Fresh Snowfall Trail — Tawang Winter Trip">
-            <img src="./images/24.jpeg" class="img-top" alt="Couple experiencing winter snowfall along pine forest road in Tawang" loading="lazy" decoding="async">
+            <img src="./images/24.webp" class="img-top" alt="Couple experiencing winter snowfall along pine forest road in Tawang" loading="lazy" decoding="async">
             <figcaption class="gallery-overlay">
               <div class="gallery-caption">Tawang Snowfall<small>Winter Adventure</small></div>
               <span class="gallery-zoom"><i class="fas fa-expand"></i></span>
@@ -890,7 +890,7 @@
         </div>
 
         <div class="map-shell reveal">
-          <div class="map-tabs" role="tablist" aria-label="Northeast Destination Map Switcher">
+          <div class="map-tabs" role="group" aria-label="Northeast Destination Map Switcher">
             <button class="map-tab active"
               data-query="Guwahati, Assam, India"
               data-zoom="11"
@@ -1279,7 +1279,7 @@
       <div class="footer-grid">
         <div>
           <div class="footer-logo">
-            <img src="./7sisterstour%20com.png" alt="7SistersTour.com" width="52" height="38">
+            <img src="./images/logo-small.webp" alt="7SistersTour.com" width="52" height="38">
             <span>7SistersTour.com</span>
           </div>
           <p class="footer-desc">Trusted Guwahati-based Northeast India travel partner for Meghalaya, Tawang, Kaziranga &amp; Mizoram tour packages, verified stays, airport cabs, and Couple, Group &amp; Solo trips.</p>
